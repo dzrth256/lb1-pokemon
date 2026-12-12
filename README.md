@@ -13,9 +13,7 @@
   <b>
     <a href="report.ipynb">Звіт з роботи</a>
     &nbsp;·&nbsp;
-    <a href="data/pokemon_clean.csv">Очищені покемони</a>
-    &nbsp;·&nbsp;
-    <a href="data/combats_unique.csv">Унікальні бої</a>
+    <a href="data/pokemon_clean.csv">Очищена таблиця</a>
   </b>
 </p>
 
